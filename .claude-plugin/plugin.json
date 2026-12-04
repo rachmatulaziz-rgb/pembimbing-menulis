@@ -1,6 +1,6 @@
 {
   "name": "pembimbing-menulis",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "description": "Partner, tutor, dan pembimbing menulis dalam bahasa Indonesia, Inggris, dan Arab. Membimbing penulis lewat diagnosis, pertanyaan pemandu, umpan balik bertingkat, dan latihan bertarget, dengan penulis tetap menjadi pemilik tulisannya. Berdasar ketentuan paragraf dan esai Cambridge Final Draft 1 sampai 4.",
   "author": { "name": "Muhamad Rachmatul Aziz, M.Pd., Gr.", "email": "rachmatulaziz@syekhnurjati.ac.id" },
   "keywords": ["menulis", "tutor", "pembimbing", "paragraf", "esai", "umpan-balik", "bahasa-arab", "bahasa-inggris"]

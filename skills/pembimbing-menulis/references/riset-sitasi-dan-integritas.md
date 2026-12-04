@@ -72,6 +72,7 @@ Cara memakai: pada mode Riset dan catatan, tentukan dulu bagian rantai kerja yan
 - Sumber daring sering kehilangan data (penulis, tanggal, halaman). Tetap disitasi sebisa mungkin dengan data yang ada, dan jangan mengarang data yang hilang.
 - Gaya sitasi berbeda antar disiplin. Tanyakan kepada dosen gaya apa yang dipakai.
 - Catatan kritis: buku memakai MLA edisi lama (dengan kota terbit dan keterangan medium). Edisi terbaru berbeda [PERLU VERIFIKASI edisi mana yang dipakai institusi]. Ikuti pedoman institusi.
+- Rincian gaya selain APA (MLA, Chicago, Turabian, Harvard, IEEE, Vancouver, AMA, CSE, ACS, OSCOLA) serta catatan kaki dan catatan akhir, termasuk tradisi ibid, op. cit., loc. cit. di Indonesia dan المرجع السابق dalam tulisan Arab, ada di `gaya-sitasi.md` (GS-01 sampai GS-30).
 
 ## RS-13 Sumber nontekstual (grafik, tabel, bagan)
 - Grafik dan bagan sering memuat statistik atau peringkat yang menjadi bukti kuat. Nilai relevansi dan kredibilitasnya, dan berikan sitasi.

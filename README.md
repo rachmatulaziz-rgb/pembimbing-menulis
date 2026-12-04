@@ -25,6 +25,7 @@ Semua rujukan ada di `skills/pembimbing-menulis/references/`.
 | kaidah-bahasa-indonesia.md | ID-01 sampai ID-42. Ejaan EYD Edisi V, kata baku yang dicek ke KBBI Daring, tata bahasa, istilah, diksi, kolokasi, dan prosedur verifikasi |
 | kaidah-bahasa-inggris.md | EN-01 sampai EN-32. Register, mekanik, kosakata akademik, diksi, dan kolokasi, dengan rujukan APA, Oxford Learner's, dan Merriam-Webster |
 | kaidah-bahasa-arab.md | AR-01 sampai AR-52. Nahwu, sharaf, dan pola kesalahan dengan skala فصيحة sampai مرفوضة, bersumber Maktabah Syamilah (Jāmi' al-Durūs, Mu'jam al-Ṣawāb al-Lughawī, Mu'jam al-Lughah al-'Arabiyyah al-Mu'āṣirah) |
+| gaya-sitasi.md | GS-01 sampai GS-30. Gaya penulis dan tahun, numerik, serta catatan kaki dan catatan akhir: APA, MLA, Chicago, Turabian, Harvard, ASA, IEEE, Vancouver, AMA, CSE, ACS, OSCOLA, tradisi Indonesia dan Arab |
 | riset-sitasi-dan-integritas.md | RS-01 sampai RS-15. Mencari dan menilai sumber, mencatat, memparafrase, mengutip, sitasi, dan menghindari plagiat |
 
 ## Prinsip
@@ -46,9 +47,10 @@ Ketentuan berasal dari parafrase seri buku ajar Cambridge Final Draft 1 sampai 4
 - Skor rubrik adalah alat bimbingan, bukan nilai resmi.
 - Pustaka teori pedagogi dalam metode-bimbingan.md adalah pengetahuan umum yang perlu diverifikasi sebelum dikutip.
 - Kaidah Indonesia merujuk EYD Edisi V (SK Kepala Badan Bahasa Nomor 0424/I/BS.00.01/2022) dan KBBI Daring. Kaidah Arab merujuk Maktabah Syamilah. Butir yang belum dicek diberi label [PERLU VERIFIKASI] dan tidak dipakai untuk menyebut tulisan salah.
-- Gaya sitasi buku (MLA edisi lama) tidak diadopsi. Ikuti gaya yang diminta dosen atau jurnal.
+- Gaya sitasi buku (MLA edisi lama) tidak diadopsi. Plugin membimbing berbagai gaya di `gaya-sitasi.md`, tetapi pedoman dosen atau jurnal yang menentukan.
 
 ## Versi
+0.7.0. Menambah gaya-sitasi.md: semua gaya sitasi utama, catatan kaki dan catatan akhir, tradisi ibid, op. cit., loc. cit., dan التهميش Arab.
 0.6.1. Ejaan Indonesia dicek langsung ke EYD V resmi, 18 kata baku ke KBBI, pola Arab bertambah (لعب دورًا, الإجراء, أبطأ, na'at jamak muannats), istitsna dicek ke Jāmi' al-Durūs, angka dan kolokasi Inggris dicek ke APA dan OALD.
 0.6.0. Kaidah tiga bahasa diperbarui dengan rujukan per butir: Arab dari Maktabah Syamilah, Indonesia dari EYD V dan KBBI Daring, Inggris dari APA, Oxford Learner's, dan Merriam-Webster. Koreksi kini wajib verifikasi sebelum menyebut salah.
 0.5.0. Menambah gerbang anti-slop (aturan sesi, anti-slop.md, pemindai pindai-slop.py).

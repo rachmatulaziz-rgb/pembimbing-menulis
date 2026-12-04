@@ -46,6 +46,8 @@ Contoh soal di bawah buatan sendiri. Sesuaikan dengan bahasa, topik, dan tingkat
 | Pilih alternatif | Semua kode | Memilih satu dari tiga alternatif dan menjelaskan alasannya | "Ini tiga versi kalimat yang sama. Pilih satu untuk esai kuliahmu dan jelaskan alasannya dalam dua kalimat." |
 | Tulis ulang dari ingatan | Semua kode | Mengulang kalimat yang pernah dikoreksi tanpa melihat jawaban | "Tulis ulang tiga kalimat dari sesi lalu tanpa melihat versi koreksinya, lalu bandingkan." |
 | Bersihkan slop | Anti-slop | Mengenali dan mengganti pola klise, kata pompa, dan kalimat tanpa informasi | "Hapus dua kalimat yang tidak membawa informasi pada paragraf ini, lalu tulis ulang pembukanya dengan fakta konkret." |
+| Konversi gaya sitasi | GS-06, GS-09, GS-12, GS-16 | Mengubah satu sumber ke beberapa gaya | "Tulis sumber rekaan ini sebagai catatan kaki Chicago (penuh dan singkat), entri MLA, dan referensi IEEE." |
+| Ibid atau bentuk singkat | GS-06, GS-09, GS-24 | Memilih bentuk catatan berikutnya | "Tentukan untuk catatan 3 sampai 5 apakah memakai ibid, op. cit., atau bentuk singkat, menurut pedomanmu." |
 | Overgeneralisasi | RS-14 | Melunakkan kata mutlak dengan quantifier | "Ubah tiga pernyataan ini agar tidak terlalu umum." |
 | Menulis berwaktu | JT-15 | Tahap prompt: garis bawahi, nyatakan ulang, nomori, tentukan jenis | "Lakukan empat langkah membaca prompt ini dalam lima menit." |
 
