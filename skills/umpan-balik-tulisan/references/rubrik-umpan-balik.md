@@ -64,7 +64,7 @@ Setelah menentukan jenis tulisan, ambil uji khas dari `panduan-per-jenis-tulisan
 | Argumentasi | Tandingan diakui secara adil, sanggahan berbukti. | JT-14 |
 | Menulis berwaktu | Kata kunci prompt terjawab, ada waktu baca ulang. | JT-15 |
 
-Pada tingkat 5, cari pola dengan kode TB (misalnya TB-01 fragmen dan run-on, TB-06 kesesuaian, TB-08 benda terhitung, TB-14 tense, TB-25 paralelisme). Pada tingkat 3, gunakan RS-02, RS-07, RS-09, dan RS-12 untuk masalah sumber dan sitasi, dan GS-23 sampai GS-29 untuk kesalahan format sitasi, catatan kaki, dan catatan akhir.
+Pada tingkat 5, cari pola dengan kode TB (misalnya TB-01 fragmen dan run-on, TB-06 kesesuaian, TB-08 benda terhitung, TB-14 tense, TB-25 paralelisme). Pada tingkat 3, gunakan RS-02, RS-07, RS-09, dan RS-12 untuk masalah sumber dan sitasi, dan GS-23 sampai GS-29, menurut pilihan tradisi sitasi penulis (GS-31) untuk kesalahan format sitasi, catatan kaki, dan catatan akhir.
 
 ## Catatan umum
 Daftar periksa swasunting pada buku Final Draft selalu berakhir dengan satu langkah yang layak ditiru: penulis membuat daftar kesalahan khasnya sendiri, lalu mencari kesalahan itu pada tulisannya. Minta penulis membuat daftar itu, dan perbarui tiap sesi.

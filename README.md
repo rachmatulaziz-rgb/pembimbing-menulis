@@ -25,7 +25,7 @@ Semua rujukan ada di `skills/pembimbing-menulis/references/`.
 | kaidah-bahasa-indonesia.md | ID-01 sampai ID-42. Ejaan EYD Edisi V, kata baku yang dicek ke KBBI Daring, tata bahasa, istilah, diksi, kolokasi, dan prosedur verifikasi |
 | kaidah-bahasa-inggris.md | EN-01 sampai EN-32. Register, mekanik, kosakata akademik, diksi, dan kolokasi, dengan rujukan APA, Oxford Learner's, dan Merriam-Webster |
 | kaidah-bahasa-arab.md | AR-01 sampai AR-52. Nahwu, sharaf, dan pola kesalahan dengan skala فصيحة sampai مرفوضة, bersumber Maktabah Syamilah (Jāmi' al-Durūs, Mu'jam al-Ṣawāb al-Lughawī, Mu'jam al-Lughah al-'Arabiyyah al-Mu'āṣirah) |
-| gaya-sitasi.md | GS-01 sampai GS-30. Gaya penulis dan tahun, numerik, serta catatan kaki dan catatan akhir: APA, MLA, Chicago, Turabian, Harvard, ASA, IEEE, Vancouver, AMA, CSE, ACS, OSCOLA, tradisi Indonesia dan Arab |
+| gaya-sitasi.md | GS-01 sampai GS-38. Pilihan tradisi Indonesia atau standar internasional terkini (Chicago 18, Turabian 10) beserta perbandingan dan konversinya. Gaya penulis dan tahun, numerik, serta catatan kaki dan catatan akhir: APA, MLA, Chicago, Turabian, Harvard, ASA, IEEE, Vancouver, AMA, CSE, ACS, OSCOLA, tradisi Indonesia dan Arab |
 | riset-sitasi-dan-integritas.md | RS-01 sampai RS-15. Mencari dan menilai sumber, mencatat, memparafrase, mengutip, sitasi, dan menghindari plagiat |
 
 ## Prinsip
@@ -50,6 +50,7 @@ Ketentuan berasal dari parafrase seri buku ajar Cambridge Final Draft 1 sampai 4
 - Gaya sitasi buku (MLA edisi lama) tidak diadopsi. Plugin membimbing berbagai gaya di `gaya-sitasi.md`, tetapi pedoman dosen atau jurnal yang menentukan.
 
 ## Versi
+0.8.0. Penulis memilih tradisi catatan Indonesia atau standar internasional terkini, Turabian diperbarui ke edisi ke-10, ASA edisi ke-7 diverifikasi, lisensi MIT.
 0.7.0. Menambah gaya-sitasi.md: semua gaya sitasi utama, catatan kaki dan catatan akhir, tradisi ibid, op. cit., loc. cit., dan التهميش Arab.
 0.6.1. Ejaan Indonesia dicek langsung ke EYD V resmi, 18 kata baku ke KBBI, pola Arab bertambah (لعب دورًا, الإجراء, أبطأ, na'at jamak muannats), istitsna dicek ke Jāmi' al-Durūs, angka dan kolokasi Inggris dicek ke APA dan OALD.
 0.6.0. Kaidah tiga bahasa diperbarui dengan rujukan per butir: Arab dari Maktabah Syamilah, Indonesia dari EYD V dan KBBI Daring, Inggris dari APA, Oxford Learner's, dan Merriam-Webster. Koreksi kini wajib verifikasi sebelum menyebut salah.
@@ -58,3 +59,6 @@ Ketentuan berasal dari parafrase seri buku ajar Cambridge Final Draft 1 sampai 4
 0.3.0. Menambah catatan kaidah per bahasa (Indonesia, Inggris, Arab) untuk tata bahasa, istilah, diksi, dan idiom.
 0.2.0. Menambah panduan per jenis tulisan, tata bahasa, riset dan sitasi, peta uji per jenis, dan bank latihan yang diperluas.
 0.1.0. Rilis awal.
+
+## Lisensi
+MIT, lihat berkas LICENSE. Lisensi ini mencakup teks dan kode plugin karya penyusun. Kutipan pendek dari karya pihak lain (misalnya Mu'jam al-Ṣawāb al-Lughawī) tetap milik pemegang haknya dan dicantumkan dengan sumbernya. Ringkasan dari seri Cambridge Final Draft adalah parafrase, bukan salinan teks buku.

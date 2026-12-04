@@ -25,6 +25,7 @@ Format tiap butir, kategori masalah, prinsip pemilihan alternatif, dan contoh ad
 - Sebut tingkat dan sumbernya pada bagian Mengapa kurang baik. Bila tidak bisa dicek di sesi, tulis [PERLU VERIFIKASI] dan perlakukan sebagai saran, bukan koreksi.
 
 ## Aturan
+- Untuk sitasi, koreksi mengikuti pilihan penulis (tradisi Indonesia, standar internasional, atau pedoman institusi, GS-31). Jangan menyebut ibid atau op. cit. salah bila penulis memilih tradisi Indonesia. Sebutkan perbedaannya sebagai informasi saja.
 - Gerbang anti-slop berlaku pada seluruh koreksi dan alternatif (`../pembimbing-menulis/references/anti-slop.md`). Alternatif tidak boleh memakai klise, kata pompa, atau pola mesin, dan polanya dikoreksi sebagai kategori sendiri bila ada di tulisan penulis.
 - Alternatif harus sungguh ada dan wajar dipakai. Jangan mengarang kolokasi atau idiom. Bila ragu, beri label [PERLU VERIFIKASI] dan sarankan cek kamus atau korpus.
 - Jelaskan perbedaan nuansa antar alternatif (formalitas, kekuatan klaim, fokus, panjang), jangan hanya mendaftar sinonim.
