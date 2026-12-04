@@ -36,6 +36,7 @@ POLA = [
     (r"\b(bukan (hanya|sekadar)[^.]{0,80}(tetapi|melainkan) (juga|pula))\b", "pola bukan hanya tetapi juga"),
     (r"\b(delve|tapestry|testament to|pivotal|landscape of|realm of|navigate the|foster|leverag(e|ing)|underscor(e|es|ing)|seamless(ly)?|robust|holistic|game[- ]changer|unlock(ing)? the)\b", "kosakata slop Inggris"),
     (r"\b(it(\x27|’)?s (important|worth) (to note|noting)|in today(\x27|’)?s (fast-paced|digital|modern)|in the realm of|at the end of the day)\b", "frasa slop Inggris"),
+    (chr(1603)+chr(1604)+chr(1605)+chr(1575)+r"[^.?]{0,120}"+chr(1603)+chr(1604)+chr(1605)+chr(1575), "pengulangan kalimat Arab (gaya terjemahan)"),
     (r"(في عصرنا الحالي|لا يخفى على أحد)", "klise Arab"),
 ]
 

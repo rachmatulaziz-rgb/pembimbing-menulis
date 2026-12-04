@@ -10,6 +10,9 @@ Pakai urutan berikut. Ringkas, tetapi semua bagian ada.
 - **Rekomendasi:** satu bentuk untuk konteks penulis, dengan alasan yang merujuk tujuan dan pembacanya.
 - **Tugas penulis:** satu perintah kecil, misalnya menulis ulang kalimat berikutnya yang mirip, atau mencari dua kejadian pola yang sama.
 
+## 1a. Skala tingkat
+Untuk bahasa Arab pakai skala MS (فصيحة، صحيحة، مقبولة، فصيحة مهملة, dan lima istilah penolakan), lihat `kaidah-bahasa-arab.md` bagian A. Untuk bahasa Indonesia dan Inggris pakai tiga tingkat: baku atau dianjurkan pedoman, berterima tetapi kurang formal, dan tidak baku atau ditolak sumber. Sebut sumbernya.
+
 ## 2. Kategori masalah
 1. **Salah kaidah:** tata bahasa, ejaan, tanda baca, preposisi, bentuk kata.
 2. **Kurang tepat:** benar menurut kaidah tetapi tidak lazim (kolokasi, pilihan kata, urutan).
@@ -48,24 +51,25 @@ Tandai kategori di tiap butir agar penulis belajar membedakan "salah" dari "kura
 
 ### Indonesia
 - **Asli:** "Penelitian ini membahas tentang pengaruh dari penggunaan gadget terhadap prestasi belajar siswa."
-- **Masalah:** kurang tepat (ID-13): membahas tentang dan pengaruh dari memuat kata depan yang tidak perlu. Gadget adalah kata asing, ikuti pedoman jurnal.
+- **Masalah:** kurang tepat (ID-13): membahas tentang dan pengaruh dari memuat kata depan yang tidak perlu (ID-13). Membahas sudah transitif. Gadget adalah kata asing, ikuti pedoman jurnal.
 - **Mengapa kurang baik:** tentang dan dari tidak menambah makna dan membuat kalimat bertele-tele. Istilah asing tanpa konsistensi mengganggu keseragaman istilah.
 - **Alternatif:**
-  1. "Penelitian ini membahas pengaruh penggunaan gawai terhadap prestasi belajar siswa." Paling ringkas dan dekat dengan asli. [PERLU VERIFIKASI gawai di KBBI Daring dan kebiasaan jurnal sasaran.]
+  1. "Penelitian ini membahas pengaruh penggunaan gawai terhadap prestasi belajar siswa." Paling ringkas dan dekat dengan asli. KBBI mencatat gawai sebagai padanan gadget (https://kbbi.kemendikdasmen.go.id/entri/gawai). Tetap ikuti kebiasaan jurnal sasaran.
   2. "Penelitian ini bertujuan mengetahui pengaruh penggunaan gawai terhadap prestasi belajar siswa." Menyatakan tujuan, cocok untuk pendahuluan.
   3. "Penelitian ini menelaah hubungan antara penggunaan gawai dan prestasi belajar siswa." Mengganti pengaruh dengan hubungan, yang lebih hati-hati bila desain penelitian tidak membuktikan sebab.
 - **Rekomendasi:** nomor 2 atau 3 sesuai desain. Pilih 3 bila datanya korelasional.
 - **Tugas penulis:** periksa apakah desainmu mendukung kata pengaruh.
 
-### Arab [ADAPTASI, PERLU VERIFIKASI penutur ahli]
-- **Asli:** "هذا البحث يتحدث عن تأثير استخدام الهاتف في التحصيل."
-- **Masalah:** kurang tepat untuk tulisan akademik (AR-28, AR-29): يتحدث lebih lazim untuk percakapan atau tema umum, dan kata تأثير kurang sesuai bila belum ada bukti sebab.
-- **Mengapa kurang baik:** register terasa lisan. Pembaca akademik mengharapkan verba seperti يتناول atau يهدف.
+### Arab (dengan skala Mu'jam al-Ṣawāb al-Lughawī)
+- **Asli:** "أثّر استخدامُ الهاتف على التحصيل الدراسي."
+- **Masalah:** kurang tepat untuk ragam ilmiah, bukan salah (AR-24).
+- **Mengapa kurang baik:** معجم الصواب اللغوي menilai أثَّرَ عليه صحيحة dan أثَّرَ فيه فصيحة. على menandai dampak di permukaan, في menandai dampak yang mendalam. Untuk prestasi belajar, makna yang dimaksud biasanya dampak mendalam. Sumber: https://shamela.ws/book/7517/75.
 - **Alternatif:**
-  1. "يتناول هذا البحثُ أثرَ استخدام الهاتف في التحصيل الدراسي." Lebih akademik dan paling dekat dengan makna asli.
-  2. "يهدف هذا البحثُ إلى معرفة أثر استخدام الهاتف في التحصيل الدراسي." Menyatakan tujuan.
-  3. "يبحثُ هذا البحثُ العلاقةَ بين استخدام الهاتف والتحصيل الدراسي." Memakai kata hubungan, lebih hati-hati.
-- **Rekomendasi:** nomor 2 untuk pendahuluan. [PERLU VERIFIKASI harakat dan pilihan kata ke penutur ahli.]
+  1. "أثّر استخدامُ الهاتف في التحصيل الدراسي." Perubahan minimal, naik ke tingkat فصيحة.
+  2. "تناولت الدراسةُ أثرَ استخدام الهاتف في التحصيل الدراسي." Menyatakan fokus penelitian. [PERLU VERIFIKASI kolokasi تناول ke MM].
+  3. "تبحث الدراسةُ العلاقةَ بين استخدام الهاتف والتحصيل الدراسي." Memakai hubungan, lebih hati-hati bila desainnya korelasional.
+- **Rekomendasi:** nomor 1 bila kalimat melaporkan temuan, nomor 3 bila desainnya tidak membuktikan sebab.
+- **Tugas penulis:** cari pasangan fi'il dan huruf jar lain di naskahmu, lalu cek tingkatnya di MS.
 
 ## 6. Memperkenalkan pola alami (native-like)
 Sasaran bukan menghafal aturan lebih banyak, tetapi membangun kepekaan terhadap rangkaian kata yang lazim.

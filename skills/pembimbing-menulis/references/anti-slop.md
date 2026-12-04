@@ -14,6 +14,8 @@ Berkas ini sengaja memuat contoh pola yang dilarang, jadi dikecualikan dari pemi
 
 **Struktur berpola.** "Bukan hanya X, tetapi juga Y" sebagai tumpuan tiap paragraf. Tiga serangkai yang dipaksakan (tiga kata sifat, tiga manfaat, tiga langkah) tanpa alasan isi. Antitesis retoris. Kalimat penutup paragraf yang mengulang kalimat topik dengan kata lain. Paragraf dengan panjang kalimat nyaris sama.
 
+**Gaya terjemahan Arab.** Pola كلما ... كلما dalam satu kalimat dan ungkapan yang oleh معجم الصواب اللغوي digolongkan الأساليب المترجمة. Lihat AR-16 dan AR-32.
+
 **Format berlebih.** Judul dan butir untuk jawaban yang cukup satu paragraf, huruf tebal di mana-mana, dan tabel untuk dua baris isi.
 
 **Kehati-hatian kosong.** Setiap kalimat dilunakkan ("mungkin", "sebaiknya", "cenderung") tanpa dasar. Hedging dipakai sesuai kekuatan bukti, bukan sebagai kebiasaan (lihat TB-21, RS-14).
@@ -47,4 +49,4 @@ Saat memberi umpan balik tentang tulisan penulis:
 - Plugin tidak mengubah model yang dipakai. Ia hanya menambah aturan sesi dan alat pemindai. Mutu keluaran tetap bergantung pada model di sesi itu, dan tidak ada jaminan nol slop di akun gratis atau berbayar.
 - Pemindai bersifat regeks, jadi hanya menangkap pola yang terdaftar. Pola baru, gaya yang dangkal tanpa kata pada daftar, dan isi yang kosong tetap lolos. Pembacaan manual tetap perlu.
 - Pemindai bisa memberi peringatan yang keliru pada tulisan penulis yang sah. Putuskan dengan membaca konteks.
-- Bahasa Arab: daftar pola hanya sedikit dan perlu diperkaya penutur ahli. [ADAPTASI]
+- Bahasa Arab: Maktabah Syamilah tidak memuat daftar slop. Pola yang tercatat di sini adalah gaya terjemahan dari Mu'jam al-Ṣawāb al-Lughawī (misalnya أخذ الطائرة, AR-32) dan pengulangan كلما (AR-16). Pola lain perlu diperkaya penutur ahli.

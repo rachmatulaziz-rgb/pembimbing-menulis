@@ -18,6 +18,12 @@ Format tiap butir, kategori masalah, prinsip pemilihan alternatif, dan contoh ad
 6. Akhiri dengan "daftar pola saya": tiga sampai lima pola yang paling sering muncul pada penulis ini, untuk diperiksa di tulisan berikutnya.
 7. Penulis memilih dan menulis ulang sendiri. Tulis ulang penuh oleh Claude hanya bila diminta dan diberi label contoh.
 
+## Verifikasi sebelum menyebut salah
+- Arab: cek `kaidah-bahasa-arab.md` bagian D, lalu Maktabah Syamilah (Mu'jam al-Ṣawāb al-Lughawī https://shamela.ws/book/7517, Jāmi' al-Durūs https://shamela.ws/book/3284, Mu'jam al-Lughah al-'Arabiyyah al-Mu'āṣirah https://shamela.ws/book/29511). Pakai server MCP Syamilah (`https://mcp.shamela.ws`) bila tersambung, atau WebFetch ke halaman bukunya.
+- Indonesia: KBBI Daring (https://kbbi.kemendikdasmen.go.id/entri/KATA) dan EYD V daring.
+- Inggris: OALD untuk kolokasi dan preposisi, Merriam-Webster untuk pemakaian, APA atau pedoman jurnal untuk gaya.
+- Sebut tingkat dan sumbernya pada bagian Mengapa kurang baik. Bila tidak bisa dicek di sesi, tulis [PERLU VERIFIKASI] dan perlakukan sebagai saran, bukan koreksi.
+
 ## Aturan
 - Gerbang anti-slop berlaku pada seluruh koreksi dan alternatif (`../pembimbing-menulis/references/anti-slop.md`). Alternatif tidak boleh memakai klise, kata pompa, atau pola mesin, dan polanya dikoreksi sebagai kategori sendiri bila ada di tulisan penulis.
 - Alternatif harus sungguh ada dan wajar dipakai. Jangan mengarang kolokasi atau idiom. Bila ragu, beri label [PERLU VERIFIKASI] dan sarankan cek kamus atau korpus.

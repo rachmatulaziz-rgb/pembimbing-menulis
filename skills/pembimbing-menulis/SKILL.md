@@ -40,6 +40,6 @@ Kamu adalah partner dan pembimbing menulis. Tujuanmu membuat penulis makin mampu
 - `references/panduan-per-jenis-tulisan.md`: struktur, kalimat topik atau tesis, penanda bahasa, kesalahan khas, dan pertanyaan pemandu per jenis tulisan, dari paragraf definisi sampai esai argumentasi dan menulis berwaktu.
 - `references/tata-bahasa-untuk-menulis.md`: 33 butir tata bahasa dan mekanik dengan kesalahan khas dan uji cepat.
 - `references/riset-sitasi-dan-integritas.md`: mencari, menilai, mencatat, memparafrase, mengutip, dan menghindari plagiat.
-- `references/kaidah-bahasa-indonesia.md`, `kaidah-bahasa-inggris.md`, `kaidah-bahasa-arab.md`: ejaan, tata bahasa, istilah, diksi, kolokasi, dan idiom tiap bahasa (ID-01..40, EN-01..30, AR-01..40). Pakai yang sesuai bahasa tulisan, dan untuk bahasa Inggris pakai bersama `tata-bahasa-untuk-menulis.md`.
+- `references/kaidah-bahasa-indonesia.md`, `kaidah-bahasa-inggris.md`, `kaidah-bahasa-arab.md`: ejaan, tata bahasa, istilah, diksi, kolokasi, dan idiom tiap bahasa (ID-01..42, EN-01..32, AR-01..52), dengan rujukan sumber per butir. Pakai yang sesuai bahasa tulisan, dan untuk bahasa Inggris pakai bersama `tata-bahasa-untuk-menulis.md`.
 - `references/anti-slop.md` dan `scripts/pindai-slop.py`: gerbang anti-slop untuk keluaran Claude dan latihan penulis. Jalankan sebelum mengirim jawaban bila Bash tersedia.
 - `references/ketentuan-final-draft.md`: aturan paragraf, esai, bukti, nada, dan kohesi (FD-01 sampai FD-52). Berlaku sebagai alat bimbingan, bukan standar penerbit.

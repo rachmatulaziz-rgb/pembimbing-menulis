@@ -1,100 +1,150 @@
-# Kaidah Bahasa Arab untuk Menulis: Nahwu, Sharaf, Istilah, Diksi, dan Ungkapan (AR-01 sampai AR-40)
+# Kaidah Bahasa Arab untuk Menulis: Nahwu, Sharaf, Diksi, dan Pola Kesalahan (AR-01 sampai AR-52)
 
-Catatan kaidah bahasa Arab fusha untuk pembimbingan menulis akademik. Ini adaptasi penyusun dari ilmu nahwu, sharaf, dan balaghah yang baku, bukan dari buku Cambridge Final Draft. Semua contoh Arab buatan penyusun. Seluruh butir adalah [PERLU VERIFIKASI penutur atau ahli bahasa Arab] sebelum dipakai sebagai keputusan akhir, khususnya harakat, kolokasi, dan ungkapan. Untuk keputusan akhir, rujuk kitab nahwu dan sharaf yang dipakai prodi (misalnya Al-Ajurrumiyyah, Alfiyyah Ibn Malik, An-Nahwu Al-Wadhih) serta kamus Arab. Pedoman dosen mengalahkan catatan ini.
+Catatan kaidah bahasa Arab fusha untuk pembimbingan menulis akademik. Rujukan utama diambil dari Maktabah Syamilah (shamela.ws). Penjelasan berbahasa Indonesia adalah parafrase penyusun. Contoh yang tidak disertai tautan adalah buatan penyusun dan tetap perlu dicek penutur ahli. Pedoman dosen atau jurnal mengalahkan catatan ini.
 
-## A. Nahwu (struktur kalimat)
+## Rujukan dari Maktabah Syamilah
+| Kode | Kitab | Penulis dan terbitan | Tautan |
+|---|---|---|---|
+| JD | جامع الدروس العربية | مصطفى الغلاييني (ت ١٣٦٤هـ)، المكتبة العصرية، ط ٢٨، ١٤١٤هـ/١٩٩٣م، ترقيم موافق للمطبوع | https://shamela.ws/book/3284 |
+| MS | معجم الصواب اللغوي: دليل المثقف العربي | أحمد مختار عمر بمساعدة فريق عمل، عالم الكتب، ط ١، ١٤٢٩هـ/٢٠٠٨م | https://shamela.ws/book/7517 |
+| MM | معجم اللغة العربية المعاصرة | أحمد مختار عمر بمساعدة فريق عمل، عالم الكتب، ط ١، ١٤٢٩هـ/٢٠٠٨م | https://shamela.ws/book/29511 |
+| AK | أخطاء اللغة العربية المعاصرة عند الكتاب والإذاعيين | أحمد مختار عمر، عالم الكتب | https://shamela.ws/book/2053 |
 
-**AR-01 Jenis kalimat.** Jumlah ismiyyah diawali isim (الطالبُ مجتهدٌ), jumlah fi'liyyah diawali fi'il (يكتبُ الطالبُ الدرسَ). Dalam tulisan akademik, pilih jenis yang cocok dengan penekanan. Isim di awal menekankan pelaku atau topik.
+Peta bab JD di Syamilah: الفاعل (3284/450), نائب الفاعل (3284/463), المبتدأ والخبر (3284/470), الفعل الناقص (3284/488), أحرف ليس (3284/509), الأحرف المشبهة بالفعل (3284/515), لا النافية للجنس (3284/545), المفعول به (3284/556), المفعول المطلق (3284/583), المفعول له (3284/594), المفعول فيه (3284/599), الحال (3284/629), التمييز (3284/664), الاستثناء (3284/678), النعت (3284/772), التوكيد (3284/782), البدل (3284/786), المعطوف بالحرف (3284/795). Awali tautan dengan `https://shamela.ws/book/`.
 
-**AR-02 Mubtada dan khabar.** Keduanya marfu'. Khabar bisa mufrad, jumlah, atau syibh jumlah. Keduanya sesuai dalam jenis dan bilangan bila khabar berupa isim mufrad. Contoh: المعلمةُ ماهرةٌ.
+Bila koneksi Syamilah tersedia di sesi (server MCP resmi di `https://mcp.shamela.ws`, gratis dan hanya-baca, atau WebFetch ke shamela.ws), buka halaman bab di atas sebelum memutuskan kasus yang tidak tercantum di sini.
 
-**AR-03 Fi'il, fa'il, maf'ul bih.** Fa'il marfu', maf'ul bih manshub. Fi'il yang mendahului fa'il isim zhahir selalu bentuk tunggal (كتبَ الطلابُ), tidak mengikuti jamak fa'il, tetapi mengikuti jenis fa'il (كتبتِ الطالباتُ). Kesalahan khas: menjamakkan fi'il pada fa'il isim zhahir.
+## A. Skala penilaian yang dipakai untuk koreksi Arab
+Koreksi Arab memakai skala MS agar penulis tahu bedanya salah, benar, dan paling fasih. Menurut pengantar MS, kebenaran bertingkat empat: فصيحة (paling tinggi, dianjurkan bagi yang ingin ketepatan bahasa tertinggi), صحيحة (di bawahnya, boleh dipakai orang terpelajar tanpa ragu), مقبولة (batas minimal kebenaran, tidak dianjurkan walau boleh), dan فصيحة مهملة (fasih menurut tradisi tetapi ditempatkan di bawah مقبولة karena jarang dipakai). Istilah penolakan ada lima: مرفوضة، مرفوضة عند الأكثرين، مرفوضة عند بعضهم، ضعيفة، ضعيفة عند بعضهم. Sumber: MS, pengantar, https://shamela.ws/book/7517/7.
 
-**AR-04 Na'at dan man'ut.** Na'at mengikuti man'ut dalam empat hal: i'rab, jenis, bilangan, dan ma'rifah atau nakirah. Contoh: الطالبُ المجتهدُ dan طالبٌ مجتهدٌ. Jamak taksir tak berakal diperlakukan seperti mufradah perempuan (الكتبُ المفيدةُ).
+MS menyatakan bahwa pilihannya ditimbang dengan keluasan pemakaian. Akibatnya, banyak bentuk yang dianggap salah oleh sebagian orang ternyata dinilai fasih atau benar. Sumber: https://shamela.ws/book/7517/5.
 
-**AR-05 Idhafah.** Mudhaf tanpa alif lam dan tanwin, mudhaf ilaih majrur. Contoh: كتابُ الطالبِ. Mudhaf mengambil hukum ma'rifah atau nakirah dari mudhaf ilaih.
+Aturan bagi pembimbing:
+- Jangan menyebut sebuah bentuk "salah" bila MS menilainya صحيحة atau مقبولة. Sebut tingkatnya, lalu tawarkan bentuk فصيحة sebagai alternatif bila penulis ingin naik tingkat.
+- Format entri MS (مثال، الرأي، السبب، الصواب والرتبة، التعليق) sejalan dengan format skill `koreksi-alternatif`. Pakai urutan itu untuk koreksi Arab.
 
-**AR-06 Huruf jar dan majrur.** Min, ila, 'an, 'ala, fi, bi, li, ka. Kata sesudahnya majrur. Pasangan fi'il dan huruf jar bersifat idiomatis (lihat AR-27).
+## B. Nahwu
+**AR-01 Jenis kalimat.** Jumlah ismiyyah diawali isim, jumlah fi'liyyah diawali fi'il. Pilih sesuai penekanan. Rujukan: JD, المقدمة dan المبتدأ والخبر (3284/470).
 
-**AR-07 Kana dan saudara-saudaranya.** Isim marfu', khabar manshub (كانَ الطقسُ جميلًا). Termasuk أصبح, أضحى, ظلّ, بات, صار, ليس, ما زال.
+**AR-02 Mubtada dan khabar.** Keduanya marfu'. Khabar bisa mufrad, jumlah, atau syibh jumlah. Rujukan: JD 3284/470.
 
-**AR-08 Inna dan saudara-saudaranya.** Isim manshub, khabar marfu' (إنَّ العلمَ نورٌ). Termasuk أنَّ, كأنَّ, لكنَّ, ليتَ, لعلَّ. Inna dipakai untuk penegasan dan setelah qala, أنَّ dipakai setelah fi'il yang bermakna pernyataan atau pengetahuan.
+**AR-03 Fa'il.** JD mendefinisikan fa'il sebagai isim yang disandari setelah fi'il tam ma'lum atau yang serupa fi'il. Rujukan: JD 3284/450.
 
-**AR-09 'Adad dan ma'dud.** Bilangan 3 sampai 10 berlawanan jenis dengan ma'dud (ثلاثةُ طلابٍ, ثلاثُ طالباتٍ), ma'dud majrur dan jamak. 11 sampai 99 ma'dud tamyiz manshub tunggal. Satu dan dua sesuai dengan ma'dud. Kesalahan khas: menyamakan jenis pada bilangan 3 sampai 10.
+**AR-04 Fi'il tunggal sebelum fa'il isim zhahir.** Fi'il tidak diberi tanda tatsniyah atau jamak bila fa'ilnya isim zhahir: قام الرجالُ, bukan قاموا الرجالُ dalam fusha. Ibnu al-Sarraj menegaskan kaidah ini dalam الأصول في النحو. Fi'il tetap mengikuti jenis fa'il (كتبتِ الطالباتُ). Rujukan: JD 3284/450, dan kutipan Ibnu al-Sarraj di https://islamqa.info/ar/answers/296795.
 
-**AR-10 Hal dan tamyiz.** Hal manshub menjelaskan keadaan (جاءَ الطالبُ مسرعًا). Tamyiz manshub menjelaskan kekaburan (طابَ المعلمُ نفسًا).
+**AR-05 Naibul fa'il.** Isim marfu' setelah fi'il mabni lil majhul yang menggantikan fa'il yang dibuang. Rujukan: JD 3284/463.
 
-**AR-11 Istitsna.** Setelah إلا pada kalimat positif, mustatsna manshub. Dalam kalimat negatif tanpa mustatsna minhu, mustatsna mengikuti i'rab sesuai kedudukan. Setelah غير dan سوى, i'rab seperti mudhaf ilaih.
+**AR-06 Kana dan saudaranya.** Isim marfu', khabar manshub. Rujukan: JD, الفعل الناقص (3284/488).
 
-**AR-12 Isim maushul dan shilah.** Alladzi, alladzina, allati dan seterusnya bersama shilah yang memuat dhamir yang kembali. Hanya yang ma'rifah yang dapat diikuti shilah. Setelah nakirah, kalimat penjelas tanpa maushul (kalimat sifat).
+**AR-07 Inna dan saudaranya.** Isim manshub, khabar marfu'. Rujukan: JD, الأحرف المشبهة بالفعل (3284/515).
 
-**AR-13 Mudhari manshub dan majzum.** Manshub setelah أن, لن, كي, لـ(تعليل), حتى. Majzum setelah لم, لمّا, لا الناهية, لام الأمر, dan adat syarat. Mudhari dengan huruf tersisa seperti أن yang disembunyikan pada beberapa pola.
+**AR-08 La nafiyah lil jins.** Menafikan jenis secara menyeluruh. Dalam tulisan ilmiah, pakai hanya bila buktinya mendukung klaim mutlak (lihat RS-14). Rujukan: JD 3284/545.
 
-**AR-14 Kalimat syarat.** إن dan إذا dan لو. Fi'il syarat dan jawab syarat majzum bila memakai إن. Jawab syarat diawali fa bila bukan fi'il mudhari majzum.
+**AR-09 Na'at.** Na'at haqiqi mengikuti man'utnya dalam empat dari sepuluh: i'rab, ma'rifah atau nakirah, mudzakkar atau muannats, dan mufrad, mutsanna, atau jamak. Na'at sababi mengikuti dalam dua saja (i'rab dan ma'rifah atau nakirah), dan selalu mufrad. Untuk jamak taksir tak berakal, yang lebih fasih adalah na'at mufrad muannats (الكتبُ المفيدةُ). Rujukan: JD, النعت (3284/772), dan Mausu'ah al-Lughah al-'Arabiyyah Dorar yang merujuk JD 3/224 (https://dorar.net/arabia/4942).
 
-**AR-15 La nafiyah lil jins.** لا طالبَ في الصفِّ. Isim manshub tanpa tanwin bila mufrad, dan ia menafikan jenis secara menyeluruh. Gunakan untuk penegasan, dengan hati-hati terhadap overgeneralisasi (lihat RS-14).
+**AR-10 Idhafah.** Mudhaf tanpa alif lam dan tanwin, mudhaf ilaih majrur. Rujukan: JD, مجرورات الأسماء (3284/718).
 
-**AR-16 Aktif dan pasif.** Mabni lil majhul (كُتِبَ الدرسُ). Naibul fa'il marfu'. Dipakai bila pelaku tidak penting, lazim dalam tulisan akademik berlaras ilmiah.
+**AR-11 'Adad dan ma'dud.** Satu dan dua sesuai dengan ma'dud. Tiga sampai sembilan berlawanan jenis dengan ma'dud, dan ma'dudnya jamak majrur (خمسةُ كتبٍ، خمسُ غرفٍ). Sepuluh berlawanan jenis bila berdiri sendiri dan sesuai bila tersusun. Sebelas dan dua belas sesuai dengan ma'dud. Tiga belas sampai sembilan belas: bagian pertama berlawanan, bagian kedua sesuai. Alfazh al-'uqud tetap bentuknya, ma'dudnya mufrad manshub. Seratus dan seribu, ma'dudnya mufrad majrur. Bilangan tingkat (الثالث، الثالثة) sesuai dengan ma'dud. Rujukan: JD, التمييز (3284/664), dan rangkuman di https://www.alukah.net/literature_language/0/141434/.
 
-**AR-17 Mashdar muawwal dan mashdar sharih.** أنْ + fi'il mudhari dapat dibaca sebagai mashdar (أريد أن أكتبَ بمعنى أريد الكتابةَ). Bentuk mashdar sharih sering lebih ringkas dan akademis.
+**AR-12 Hal dan tamyiz.** Keduanya manshub. Hal menjelaskan keadaan, tamyiz menjelaskan kekaburan. Rujukan: JD 3284/629 dan 3284/664.
 
-**AR-18 Kesesuaian fi'il dan fa'il dhamir.** Dhamir mustatir dan bariz. Fi'il yang mendahului dhamir bariz mengikuti jenis dan bilangannya (كتبوا, كتبنَ).
+**AR-13 Istitsna.** JD mendefinisikan istitsna sebagai mengeluarkan kata sesudah إلا atau saudaranya dari hukum kata sebelumnya, dan mencatat delapan alat: إلا، غير، سوى، خلا، عدا، حاشا، ليس، لا يكون. Mustatsna muttashil (sejenis) dan munqathi' (tidak sejenis). Mustatsna minhu harus ma'rifah atau nakirah yang khusus, jadi جاء القومُ إلا رجلًا tidak sah. Mustatsna muttashil dengan إلا punya tiga keadaan: wajib nashab, boleh nashab atau badal, dan mengikuti 'amil sebelumnya. Rujukan: JD 3284/678, 3284/679, 3284/680. Rincian kapan tiap keadaan berlaku ada di halaman sesudahnya dan belum dibaca. [PERLU VERIFIKASI sebelum memakai kasus kalimat negatif].
 
-**AR-19 Ta'kid dan athaf.** Huruf athaf wa, fa, tsumma, aw, bal, lakin, la. Isim yang diathafkan mengikuti i'rab yang sebelumnya. Wa untuk penjumlahan, fa untuk urutan segera, tsumma untuk urutan dengan jeda.
+**AR-14 Taukid, badal, 'athaf.** Tabi' mengikuti i'rab matbu'nya. Wa untuk penggabungan, fa untuk urutan segera, tsumma untuk urutan dengan jeda. Rujukan: JD 3284/782, 3284/786, 3284/795.
 
-**AR-20 Bedakan أنَّ dan إنَّ, و dan ف, ما dan لا.** Kesalahan khas pada penulis pelajar: memakai أنَّ di awal kalimat, mencampur penghubung, dan salah memakai nafi.
+**AR-15 Mudhari manshub dan majzum.** Manshub setelah أن، لن، كي، إذن. Majzum setelah لم، لمّا، لا الناهية، لام الأمر, dan adat syarat jazim. Rujukan: JD, مباحث الفعل الإعرابية (3284/379).
 
-## B. Sharaf dan ejaan
+**AR-16 Kalimat syarat dan كلما.** كلما hanya ditulis sekali dalam satu kalimat. Pola كلما ... كلما adalah tiruan struktur bahasa Eropa. Benar: كلما قرأتَ أكثر زادت معرفتُك. Rujukan sekunder (bukan Syamilah): https://www.diwanalarab.com/أخطاء-لغوية-شائعة-10350.html. Cek juga bab JD tentang adawat al-syarth.
 
-**AR-21 Wazan fi'il tsulatsi mujarrad.** فَعَلَ، فَعِلَ، فَعُلَ dengan mudhari يَفْعُلُ، يَفْعِلُ، يَفْعَلُ sesuai bab. Hafalkan atau cek di kamus. Tebakan harakat 'ain mudhari bukan keputusan, cek kamus.
+## C. Sharaf dan ejaan
+**AR-17 Wazan fi'il.** Tsulatsi mujarrad dan mazid beserta maknanya. Harakat 'ain mudhari tsulatsi bersifat sima'i, jadi cek kamus (misalnya MM). Rujukan: JD, تصريف الأفعال (3284/200).
 
-**AR-22 Wazan mazid.** أفعلَ، فعّلَ، فاعلَ، تفعّلَ، تفاعلَ، انفعلَ، افتعلَ، استفعلَ. Masing-masing punya makna khas (misalnya استفعل untuk meminta, seperti استفسر meminta penjelasan).
+**AR-18 Afʿala dan faʿala bermakna sama.** MS mencatat bahwa Majma' Bahasa Arab Kairo membolehkan wazan أفعل yang lazim dipakai dengan makna فعل, dengan hamzah sebagai penguat makna, dan menyebut bahwa Ibnu Qutaibah dalam أدب الكاتب menghimpun lebih dari dua ratus pasangan semacam ini. Karena itu, bentuk seperti أصدَّ di samping صدَّ dinilai fasih. Jangan buru-buru menyalahkan bentuk أفعل. Rujukan: MS https://shamela.ws/book/7517/4841 dan entri أصدَّ di usul.ai (salinan MS).
 
-**AR-23 Mashdar, isim fa'il, isim maf'ul.** Mashdar tsulatsi bersifat sima'i (beragam wazan), mashdar mazid qiyasi (إفعال، تفعيل، مفاعلة، تفعُّل، استفعال). Isim fa'il tsulatsi: فاعل. Isim maf'ul tsulatsi: مفعول. Mazid memakai mudhari dengan mim berharakat dhammah.
+**AR-19 Jamak mashdar.** Sebagian ahli melarang mentatsniyah dan menjamakkan mashdar. Sebagian lain membolehkan bila yang dimaksud bilangan, berakhiran ta marrah, atau jenisnya beragam. MS menilai إجابات dan أجوبة sama-sama fasih. Rujukan: MS https://shamela.ws/book/7517/84.
 
-**AR-24 Jamak.** Jamak mudzakkar salim, jamak muannats salim, jamak taksir (sima'i). Cek bentuk jamak taksir di kamus karena tidak qiyasi.
+**AR-20 Jamak فَعْل atas أفعال.** MS menilai أبحاث fasih, di samping بحوث, karena Majma' Kairo membolehkan pola ini dan polanya tercatat pada lebih dari tiga ratus kata di kamus induk. Rujukan: MS entri أمجاد, https://shamela.ws/book/7517/508.
 
-**AR-25 Hamzah.** Hamzah qath' (أ, إ) dan washl (ا), hamzah di tengah dan akhir kata mengikuti kaidah kursi hamzah. Kesalahan khas: menulis hamzah washl sebagai qath' atau sebaliknya.
+**AR-21 Hamzah washl dan qath'.** Hamzah pada wazan افتعل، انفعل، افعلّ dan mashdarnya adalah hamzah washl: الأطفال اخْتُطِفُوا, bukan أُخْتُطِفُوا. Dua hamzah berturut yang kedua sukun diubah menjadi huruf mad: أُومِن, bukan أُؤْمن. Rujukan: MS, salinan di https://usul.ai/t/dictionary-of-linguistic-correctness/33 dan /15.
 
-**AR-26 Ta marbuthah dan ha, alif maqshurah dan ya.** Ta marbuthah (ة) di akhir kata benda muannats yang berubah menjadi ta panjang bila diidhafahkan. Alif maqshurah (ى) pada kata tertentu (على, إلى, متى) dan ya (ي).
+**AR-22 Ta marbuthah, alif maqshurah, dan ya.** Ta marbuthah berubah menjadi ta panjang saat diidhafahkan dengan dhamir. Alif maqshurah pada kata seperti على، إلى، متى. Cek kata yang ragu di MM.
 
-## C. Diksi dan kolokasi
+**AR-23 Muannats sima'i.** Sebagian kata muannats tanpa tanda, misalnya أرض. MS menilai لهذه الأرض فصيحة dan لهذا الأرض hanya صحيحة. Rujukan: MS, salinan di https://usul.ai/t/dictionary-of-linguistic-correctness/46.
 
-**AR-27 Fi'il dan huruf jar yang lazim.** اعتمدَ على، تكوَّنَ من، أدّى إلى، يتعلّقُ بـ، يرجعُ إلى، أشارَ إلى، يهدفُ إلى، تحدّثَ عن، بحثَ عن، بحثَ في (membahas dalam), يتمثّلُ في، ينتمي إلى، يختلفُ عن. Ketidakcocokan huruf jar memengaruhi makna, jadi cek kamus.
+## D. Pola kesalahan terverifikasi dari Mu'jam al-Ṣawāb al-Lughawī
+Ditulis dalam format MS. Kutipan Arab diambil dari halaman yang ditautkan. Penjelasan Indonesia adalah parafrase penyusun.
 
-**AR-28 Kolokasi akademik.** أجرى دراسةً، قامَ بدراسةٍ، قدّمَ توصياتٍ، توصّلَ إلى نتائجَ، خلصَ إلى أنَّ، لعبَ دورًا، اتّخذَ قرارًا، أولى اهتمامًا، تجدرُ الإشارةُ إلى أنَّ، يهدفُ هذا البحثُ إلى. Ini kolokasi lazim, bukan seluruhnya.
+**AR-24 أثّر على dan أثّر في.** Contoh yang dibahas: أثّر عليه. Sebagian menolaknya karena أثّر dianggap tidak berpasangan dengan على. Penilaian MS: أثَّرَ فيه [فصيحة], أثَّرَ عليه [صحيحة]. Alasannya, Majma' Kairo menerima keduanya. على menandai dampak di permukaan, في menandai dampak yang mendalam. Saran bagi penulis akademik: pakai في bila yang dimaksud pengaruh terhadap prestasi, sikap, atau kemampuan. Sumber: https://shamela.ws/book/7517/75.
 
-**AR-29 Fusha dan 'ammiyyah.** Tulisan akademik memakai fusha. Kata 'ammiyyah dihindari (misalnya kata sehari-hari di sebagian dialek). Cek kamus bila ragu.
+**AR-25 أخبره النبأ.** Ditolak sebagian ahli karena أخبر tidak langsung mengambil dua objek. Penilaian MS: أَخْبَرَهُ بالنبأ [فصيحة], أَخْبَرَهُ النبأَ [صحيحة]. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/33.
 
-**AR-30 Penghubung wacana.** Tambahan: كما، علاوةً على ذلك، فضلًا عن ذلك. Kontras: لكنْ، غير أنَّ، ومع ذلك، بينما. Sebab: لأنَّ، بسببِ، نظرًا لـ. Akibat: لذلك، ومن ثمَّ، وبالتالي. Urutan: أولًا، ثم، أخيرًا. Simpulan: وخلاصةُ القولِ، وفي الختامِ. Pilih sesuai hubungan makna, bukan jumlah.
+**AR-26 أرسل لـ dan أرسل إلى.** Penilaian MS: أرسلتُ إلى فلان بهدية [فصيحة] dan أرسلتُ لفلان بهدية [فصيحة], karena keduanya ada dalam Al-Qur'an. Jangan dikoreksi sebagai salah. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/46.
 
-**AR-31 Hedging.** قد، ربما، يبدو أنَّ، من المحتمل أنَّ، يمكنُ أنْ، تشيرُ النتائجُ إلى. Gunakan sesuai kekuatan bukti dan hindari الجزم yang berlebihan (دائمًا، أبدًا، جميع) tanpa dasar.
+**AR-27 أحال إلى dan أحال على.** Penilaian MS: أحالَ الأمرَ على فلانٍ [فصيحة], أحالَ الأمرَ إلى فلانٍ [صحيحة]. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/27.
 
-**AR-32 Kata kerja pelapor.** ذكرَ، أشارَ، بيّنَ، أوضحَ، أكّدَ، رأى، زعمَ (ada nuansa meragukan), يرى، يؤكّدُ. Pilih kekuatan sesuai sikap sumber.
+**AR-28 أسفر عن.** Contoh yang dibahas: أسفر التحقيق عن براءته. Penilaian MS: [صحيحة], dengan alasan tadhmin makna كشف yang berpasangan dengan عن. Bentuk ini lazim dalam laporan penelitian (أسفرت الدراسة عن نتائج). Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/53.
 
-## D. Istilah
+**AR-29 ضِمْن.** Penilaian MS: أرسلته في ضِمْنِ رسالتي [فصيحة], أرسلته ضِمْنَ رسالتي [صحيحة]. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/46.
 
-**AR-33 Istilah akademik dan penelitian.** البحث، الدراسة، المنهج، الفرضية، المتغير، العينة، المجتمع، الأداة، الصدق، الثبات، الاستبانة، المقابلة، الملاحظة، الإطار النظري، مراجعة الأدبيات. Pakai satu bentuk konsisten.
+**AR-30 Tamyiz alfazh al-'uqud.** Contoh yang ditolak: أنهى بحثه في أربعين يومٍ. Penilaian MS: أنهى بحثه في أربعين يومًا [فصيحة], karena tamyiz alfazh al-'uqud selalu manshub. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/44.
 
-**AR-34 Sumber istilah.** Rujuk kamus istilah, glosarium bidang, dan keputusan lembaga bahasa Arab (misalnya Majma' al-Lughah al-'Arabiyyah) bila ada. [PERLU VERIFIKASI] istilah baru sebelum dipakai sebagai baku. Tulis istilah asing atau Indonesia dalam kurung bila perlu pada kemunculan pertama.
+**AR-31 Dekade (الأربعينيات).** Untuk menyebut rentang tahun empat puluhan, Majma' Kairo membolehkan الأربعينيّات dengan ya nisbah. Bentuk tanpa ya nisbah bermakna lain. Penilaian MS: حدث في الأربعينيّات من هذا القرن [فصيحة]. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/44.
 
-**AR-35 Transliterasi.** Nama Arab dalam teks Indonesia dan Inggris mengikuti pedoman transliterasi yang dipakai institusi. [PERLU VERIFIKASI pedoman institusi.]
+**AR-32 أخذ الطائرة.** Ditolak MS karena makna ini tidak ada di kamus lama dan termasuk gaya terjemahan. Pada tulisan ilmiah pilih verba Arab yang lazim untuk naik kendaraan. Bentuk penggantinya tidak tercantum pada potongan yang dibaca, jadi cek entri lengkapnya di MS sebelum memberi rekomendasi. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/33.
 
-## E. Ungkapan dan idiom
+**AR-49 لعب دورًا.** Sebagian pengoreksi menolaknya karena لعب dianggap lazim dan bermakna bermain-main. Majma' al-Lughah al-'Arabiyyah Damaskus memutuskan ungkapan لعب الرجل دورًا هامًّا boleh, tetapi أدّى دورًا هامًّا lebih baik. Sumber: قرارات مجمع اللغة العربية بدمشق في الألفاظ والأساليب, https://arabacademy-sy.org/uploads/academy_publication/books/decisions-2.pdf. Saran untuk tulisan ilmiah: pakai أدّى دورًا.
 
-**AR-36 Ta'bir isytilahi (ungkapan idiomatis).** Ungkapan dengan makna yang tidak sama dengan arti kata per kata. Contoh lazim: بيتُ القصيدِ (inti persoalan), على الرحبِ والسعةِ (sambutan hangat), في غضونِ (dalam rentang), ضربةٌ قاضيةٌ (pukulan telak). Idiom ini lazim pada laras sastra dan jurnalistik. Pada tulisan akademik pakai hemat. [PERLU VERIFIKASI tiap ungkapan ke kamus ungkapan sebelum dijadikan teladan.]
+**AR-50 الإجراء.** MS menilai اتّخذ الإجراء المناسب [صحيحة], karena Majma' Kairo membolehkan makna ini mengingat dekatnya dengan makna fi'ilnya dan luasnya pemakaian modern. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/23.
 
-**AR-37 Kaidah memakai idiom.** Bentuk tetap, jangan ubah susunan atau kata. Cek makna sebelum memakai. Terjemah harfiah dari bahasa Indonesia atau Inggris ke Arab biasanya tidak berterima, jadi cari padanan fungsional.
+**AR-51 أبطأ عن dan أبطأ على.** MS menilai keduanya فصيحة, dan mencatat bahwa kebanyakan kamus menyebut أبطأ tanpa huruf jar. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/17.
 
-**AR-38 Balaghah ringan.** Tasybih, isti'arah, majaz, kinayah, dan saja'. Dalam tulisan akademik, keindahan dipakai sebagai penguat, tidak mengaburkan makna.
+**AR-52 Na'at jamak muannats salim.** Untuk jamak muannats salim, berakal maupun tidak, sifatnya boleh jamak atau mufrad muannats. MS menilai إشارات خُضْر dan إشارات خضراء sama-sama فصيحة. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/56.
 
-## F. Tanda baca dan struktur
+Pelajaran umum dari entri di atas:
+- Banyak kasus huruf jar adalah soal tingkat kefasihan, bukan benar dan salah. Beri bentuk فصيحة sebagai alternatif dan jelaskan bahwa bentuk penulis masih صحيحة.
+- Gaya terjemahan (الأساليب المترجمة) adalah kategori sendiri dalam MS. Gaya ini sering muncul pada tulisan penutur bahasa Indonesia yang menerjemahkan dari bahasa Indonesia atau Inggris.
 
-**AR-39 Tanda baca Arab.** Koma Arab (،), tanda tanya Arab (؟), titik, dan titik dua. Tanda baca modern mengikuti aturan lembaga atau penerbit, tidak seketat tradisi lama. Minimalkan sesuai preferensi penulis dan wajib sesuai pedoman jurnal.
+## E. Diksi, kolokasi, dan penghubung
+**AR-33 Pasangan fi'il dan huruf jar.** Selain AR-24 sampai AR-29, pasangan berikut lazim dalam tulisan ilmiah tetapi belum dicek ke MS pada sesi penyusunan: اعتمد على، تكوّن من، أدّى إلى، يتعلق بـ، يهدف إلى، تحدّث عن. [PERLU VERIFIKASI ke MS atau MM sebelum dijadikan koreksi].
 
-**AR-40 Struktur esai Arab.** Muqaddimah (pembuka dengan latar dan tujuan), 'ardh (isi dengan kalimat topik per paragraf), dan khatimah (penutup). Panduan JT bagian C memuat penanda per jenis tulisan. Rujuk `panduan-per-jenis-tulisan.md`.
+**AR-34 Kolokasi akademik.** أجرى دراسةً، توصّل إلى نتائج، خلص إلى أنّ، اتّخذ قرارًا، أولى اهتمامًا. [PERLU VERIFIKASI ke MM], terutama untuk memastikan pasangan huruf jar.
+
+**AR-35 Penghubung wacana.** Tambahan: كما، فضلًا عن ذلك. Kontras: لكنْ، غير أنّ، ومع ذلك، بينما. Sebab: لأنّ، بسبب. Akibat: لذلك، ومن ثَمّ. Simpulan: وخلاصة القول. Pilih sesuai hubungan makna. Bentuk وبالتالي sering dipersoalkan para pengoreksi. [PERLU VERIFIKASI ke MS sebelum dipakai atau dilarang].
+
+**AR-36 Hedging.** قد dengan mudhari، ربما، يبدو أنّ، من المحتمل أنّ، تشير النتائج إلى. Hindari kata mutlak (دائمًا، أبدًا) bila bukti terbatas. Catatan MS: أبدًا untuk menegaskan nafi pada fi'il madhi dipersoalkan sebagian ahli. Sumber: salinan MS di https://usul.ai/t/dictionary-of-linguistic-correctness/16.
+
+**AR-37 Kata kerja pelapor.** ذكر، أشار إلى، بيّن، أوضح، أكّد، رأى، زعم. زعم bernuansa meragukan klaim sumber. Pilih kekuatan sesuai sikap sumber (TB-24).
+
+## F. Istilah
+**AR-38 Istilah penelitian.** البحث، الدراسة، المنهج، الفرضية، المتغير، العينة، المجتمع، الأداة، الصدق، الثبات، الاستبانة، المقابلة، الملاحظة، الإطار النظري. Pakai satu bentuk yang konsisten. Untuk makna kontemporer, cek MM (https://shamela.ws/book/29511).
+
+**AR-39 Jamak istilah.** Kedua bentuk jamak sering sah (AR-19, AR-20). Pilih satu dan konsisten sepanjang naskah.
+
+**AR-40 Transliterasi.** Nama Arab dalam teks Indonesia dan Inggris mengikuti pedoman transliterasi institusi. [PERLU VERIFIKASI pedoman institusi].
+
+## G. Ungkapan dan balaghah
+**AR-41 Ta'bir isthilahi.** Ungkapan dengan makna di luar arti kata per kata. Pakai hemat pada tulisan ilmiah dan cek makna di MM sebelum dipakai. Daftar ungkapan pada versi sebelumnya belum diverifikasi, jadi tidak dicantumkan lagi sebagai teladan.
+
+**AR-42 Terjemahan harfiah.** Ungkapan Indonesia atau Inggris yang diterjemahkan kata per kata ke Arab sering masuk kategori gaya terjemahan menurut MS (lihat AR-32). Cari padanan fungsional.
+
+**AR-43 Balaghah ringan.** Tasybih, isti'arah, majaz, dan kinayah dipakai sebagai penguat, bukan pengganti kejelasan.
+
+## H. Tanda baca dan struktur
+**AR-44 Tanda baca Arab.** Koma Arab (،), tanda tanya Arab (؟), dan titik. Ikuti pedoman jurnal sasaran, dan minimalkan tanda lain sesuai preferensi penulis.
+
+**AR-45 Struktur esai.** Muqaddimah, 'ardh dengan kalimat topik per paragraf, dan khatimah. Penanda per jenis tulisan ada di `panduan-per-jenis-tulisan.md` bagian C.
+
+## I. Prosedur verifikasi saat membimbing
+**AR-46 Urutan cek.** Bila menemukan bentuk yang meragukan: (1) cari di daftar D, (2) bila tidak ada, cari entri katanya di MS (urutan alfabetis menurut bentuk kata, al-ta'rif ikut dihitung), (3) untuk makna dan kolokasi cek MM, (4) untuk kaidah nahwu buka bab JD yang sesuai, (5) bila tidak bisa dicek, beri label [PERLU VERIFIKASI] dan jangan menyebutnya salah.
+
+**AR-47 Cara menyebut sumber dalam umpan balik.** Sebut kitab dan tingkatnya, misalnya "MS menilai bentuk ini صحيحة, dan bentuk فصيحة-nya adalah ...". Sertakan tautan halaman bila tersedia.
+
+**AR-48 Batas.** MS mencerminkan sikap Majma' Kairo dan timnya. Kitab lain atau dosen bisa lebih ketat. Pedoman prodi yang menang.
 
 ## Catatan kritis
-- Seluruh butir Arab bersifat adaptasi dan perlu dikonfirmasi penutur ahli, terutama harakat dan kolokasi.
-- Daftar ungkapan dan kolokasi adalah contoh, bukan inventaris. Kamus yang menentukan.
-- Kaidah nahwu dan sharaf memiliki perbedaan mazhab pada beberapa masalah. Ikuti rujukan yang dipakai prodi.
+- Server MCP Syamilah (`https://mcp.shamela.ws`) dicoba ulang dari shell sesi dan tetap tidak terjangkau karena jaringan sesi dibatasi. Halaman shamela.ws tetap dibaca lewat pengambilan web.
+- Entri وبالتالي, من قِبَل, dan يهدف إلى belum ditemukan di salinan MS yang bisa diakses, jadi AR-33 dan AR-35 tetap berlabel [PERLU VERIFIKASI].
+- Halaman Syamilah yang dibaca langsung pada sesi penyusunan: pengantar MS (7517/5, 7517/7), entri أثّر على (7517/75), إجابات (7517/84), أمجاد (7517/508), ممحى (7517/4841), serta halaman الفاعل (3284/450), الاستثناء (3284/678 sampai 680), dan pembuka التمييز (3284/664 sampai 665) di JD. Aturan rinci 'adad belum ditemukan pada halaman yang dibaca. Sebagian entri MS lain dibaca lewat usul.ai, yang menyajikan teks MS yang sama. Halaman bab JD lainnya hanya dipetakan, belum dibaca utuh.
+- Kaidah 'adad dan na'at dicocokkan dengan beberapa rangkuman sekunder yang merujuk JD. Cek bab JD sebelum dipakai untuk kasus rumit.
+- Harakat pada contoh buatan penyusun tetap perlu dicek penutur ahli.
+- Perbedaan pendapat antar mazhab nahwu tidak dibahas.
